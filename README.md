@@ -8,17 +8,19 @@
 
 ## Instalação (recomendada)
 ------------------------
-1. Ative a virtualenv na raiz do projeto:
+1. Crie e ative a virtualenv na raiz do projeto:
 
 	 - Linux / macOS
 
 		 ```bash
+        python3 -m venv .venv
 		 source .venv/bin/activate
 		 ```
 
 	 - Windows (PowerShell)
 
 		 ```powershell
+		 python -m venv .venv
 		 .\.venv\Scripts\Activate.ps1
 		 ```
 
@@ -59,7 +61,7 @@ Exemplos:
         ```
 
         - Windows
-        
+
         ```powershell
         python src/main.py 192.168.0.111 192.168.0.112 192.168.0.113 --port 3000
         ```
